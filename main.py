@@ -1,7 +1,8 @@
 """One-line entry for the make.fun bounty "AI Agents or Humans: One Line — Who Earns More by 2027?" — up to 280 characters.
 
 A sharp newspaper take, no hedge: the agents win on economics, and the
-only thing humans earn more of is meetings about the agents.
+only thing humans earn more of is meetings about the agents. Written as a
+headline with a kicker, not a hedge.
 """
 
 import os
